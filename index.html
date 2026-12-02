@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ICCC | Institute for Cyber-defence, Cross-border IP & Collaborative Tech</title>
-  <meta name="description" content="Research Institute bridging EMEA and Ukraine through resilient DefenceTech, legal sovereignty, and technological exchange.">
+  <meta name="description" content="Non-profit research institute bridging EMEA and Ukraine through cross-border IP law, digital governance, and technological resilience.">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -84,9 +84,7 @@
       padding: 0 1.5rem;
     }
 
-    /* ═══════════════════════════════════════════
-       TOP BAR (University-style quick links)
-       ═══════════════════════════════════════════ */
+    /* TOP BAR */
     .top-bar {
       background: var(--color-navy);
       color: var(--color-white);
@@ -139,9 +137,7 @@
       border-color: var(--color-white);
     }
 
-    /* ═══════════════════════════════════════════
-       MAIN HEADER
-       ═══════════════════════════════════════════ */
+    /* MAIN HEADER */
     .main-header {
       background: var(--color-white);
       border-bottom: 1px solid #e5e6e9;
@@ -257,9 +253,7 @@
       color: var(--color-white);
     }
 
-    /* ═══════════════════════════════════════════
-       BREADCRUMB
-       ═══════════════════════════════════════════ */
+    /* BREADCRUMB */
     .breadcrumb {
       background: var(--color-bg-alt);
       padding: 0.75rem 0;
@@ -288,9 +282,7 @@
       font-weight: 600;
     }
 
-    /* ═══════════════════════════════════════════
-       HERO SECTION
-       ═══════════════════════════════════════════ */
+    /* HERO SECTION */
     .hero {
       position: relative;
       background: linear-gradient(135deg, var(--color-navy) 0%, #1a2850 50%, var(--color-slate) 100%);
@@ -376,25 +368,6 @@
       flex-wrap: wrap;
     }
 
-    .btn-hero {
-      background: var(--color-white);
-      color: var(--color-navy);
-      padding: 1rem 2rem;
-      border-radius: var(--radius-sm);
-      font-weight: 700;
-      font-size: 0.95rem;
-      transition: all 0.25s;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
-    }
-
-    .btn-hero:hover {
-      background: var(--color-gold);
-      color: var(--color-navy);
-      transform: translateY(-2px);
-    }
-
     .btn-hero-outline {
       background: transparent;
       color: var(--color-white);
@@ -476,9 +449,7 @@
       letter-spacing: 0.05em;
     }
 
-    /* ═══════════════════════════════════════════
-       SECTION: USP (Three pillars short form)
-       ═══════════════════════════════════════════ */
+    /* USP SECTION */
     .usp-section {
       background: var(--color-navy);
       color: var(--color-white);
@@ -529,9 +500,7 @@
       line-height: 1.6;
     }
 
-    /* ═══════════════════════════════════════════
-       SECTION: PILLARS (Detailed)
-       ═══════════════════════════════════════════ */
+    /* PILLARS SECTION */
     .pillars-section {
       padding: 6rem 0;
       background: var(--color-white);
@@ -600,13 +569,8 @@
       transition: transform 0.4s;
     }
 
-    .pillar-card:nth-child(2)::before {
-      background: var(--color-red);
-    }
-
-    .pillar-card:nth-child(3)::before {
-      background: var(--color-forest);
-    }
+    .pillar-card:nth-child(2)::before { background: var(--color-red); }
+    .pillar-card:nth-child(3)::before { background: var(--color-forest); }
 
     .pillar-card:hover {
       transform: translateY(-4px);
@@ -614,9 +578,7 @@
       border-color: transparent;
     }
 
-    .pillar-card:hover::before {
-      transform: scaleX(1);
-    }
+    .pillar-card:hover::before { transform: scaleX(1); }
 
     .pillar-icon {
       width: 56px;
@@ -645,9 +607,7 @@
       margin-bottom: 1rem;
     }
 
-    .pillar-card h3 {
-      margin-bottom: 1rem;
-    }
+    .pillar-card h3 { margin-bottom: 1rem; }
 
     .pillar-card p {
       color: var(--color-light-slate);
@@ -655,9 +615,7 @@
       line-height: 1.65;
     }
 
-    /* ═══════════════════════════════════════════
-       SECTION: FOCUS / JURISDICTION
-       ═══════════════════════════════════════════ */
+    /* FOCUS SECTION */
     .focus-section {
       background: var(--color-bg-alt);
       padding: 6rem 0;
@@ -671,19 +629,10 @@
       align-items: center;
     }
 
-    .focus-content .section-kicker {
-      margin-bottom: 1rem;
-    }
-
+    .focus-content .section-kicker { margin-bottom: 1rem; }
     .focus-content .section-kicker::before,
-    .focus-content .section-kicker::after {
-      display: none;
-    }
-
-    .focus-content h2 {
-      margin-bottom: 1.5rem;
-    }
-
+    .focus-content .section-kicker::after { display: none; }
+    .focus-content h2 { margin-bottom: 1.5rem; }
     .focus-content p {
       color: var(--color-light-slate);
       margin-bottom: 2rem;
@@ -774,13 +723,9 @@
       font-size: 0.95rem;
     }
 
-    .map-value.accent {
-      color: var(--color-gold);
-    }
+    .map-value.accent { color: var(--color-gold); }
 
-    /* ═══════════════════════════════════════════
-       SECTION: PROJECTS (Slider-like cards)
-       ═══════════════════════════════════════════ */
+    /* PROJECTS SECTION */
     .projects-section {
       padding: 6rem 0;
       background: var(--color-white);
@@ -848,9 +793,7 @@
       background: linear-gradient(135deg, var(--color-forest), #004d3d);
     }
 
-    .project-content {
-      padding: 1.75rem;
-    }
+    .project-content { padding: 1.75rem; }
 
     .project-tag {
       display: inline-block;
@@ -865,13 +808,8 @@
       margin-bottom: 0.75rem;
     }
 
-    .project-card:nth-child(2) .project-tag {
-      color: var(--color-red);
-    }
-
-    .project-card:nth-child(3) .project-tag {
-      color: var(--color-forest);
-    }
+    .project-card:nth-child(2) .project-tag { color: var(--color-red); }
+    .project-card:nth-child(3) .project-tag { color: var(--color-forest); }
 
     .project-content h3 {
       font-size: 1.15rem;
@@ -885,9 +823,7 @@
       line-height: 1.6;
     }
 
-    /* ═══════════════════════════════════════════
-       SECTION: LEADERSHIP / PEOPLE
-       ═══════════════════════════════════════════ */
+    /* LEADERSHIP / PEOPLE */
     .people-section {
       background: var(--color-bg-alt);
       padding: 6rem 0;
@@ -956,9 +892,30 @@
       line-height: 1.4;
     }
 
-    /* ═══════════════════════════════════════════
-       SECTION: ACCORDION (FAQ/SDG style)
-       ═══════════════════════════════════════════ */
+    .fellow-wrapper {
+      margin-top: 2rem;
+      max-width: 580px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .fellow-card {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      text-align: left;
+    }
+
+    .fellow-avatar {
+      margin: 0;
+      width: 76px;
+      height: 76px;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, var(--color-navy), var(--color-blue));
+    }
+
+    /* ACCORDION */
     .accordion-section {
       padding: 5rem 0;
       background: var(--color-white);
@@ -990,9 +947,7 @@
       transition: color 0.2s;
     }
 
-    .accordion-btn:hover {
-      color: var(--color-blue);
-    }
+    .accordion-btn:hover { color: var(--color-blue); }
 
     .accordion-icon {
       width: 24px;
@@ -1042,9 +997,7 @@
       font-weight: 600;
     }
 
-    /* ═══════════════════════════════════════════
-       SECTION: CONTACT
-       ═══════════════════════════════════════════ */
+    /* CONTACT SECTION */
     .contact-section {
       padding: 6rem 0;
       background: var(--color-navy);
@@ -1066,10 +1019,7 @@
       pointer-events: none;
     }
 
-    .contact-inner {
-      position: relative;
-      z-index: 2;
-    }
+    .contact-inner { position: relative; z-index: 2; }
 
     .contact-layout {
       display: grid;
@@ -1146,9 +1096,7 @@
       padding: 2.5rem;
     }
 
-    .form-group {
-      margin-bottom: 1.25rem;
-    }
+    .form-group { margin-bottom: 1.25rem; }
 
     .form-group label {
       display: block;
@@ -1257,9 +1205,7 @@
       font-size: 0.9rem;
     }
 
-    /* ═══════════════════════════════════════════
-       FOOTER
-       ═══════════════════════════════════════════ */
+    /* FOOTER */
     footer {
       background: #0a0a1f;
       color: rgba(255, 255, 255, 0.7);
@@ -1274,9 +1220,7 @@
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
-    .footer-brand .logo-mark {
-      margin-bottom: 1rem;
-    }
+    .footer-brand .logo-mark { margin-bottom: 1rem; }
 
     .footer-brand p {
       font-size: 0.88rem;
@@ -1304,9 +1248,7 @@
       transition: color 0.2s;
     }
 
-    .footer-column a:hover {
-      color: var(--color-gold);
-    }
+    .footer-column a:hover { color: var(--color-gold); }
 
     .footer-bottom {
       padding-top: 2rem;
@@ -1325,17 +1267,10 @@
       list-style: none;
     }
 
-    .footer-legal a {
-      color: rgba(255, 255, 255, 0.5);
-    }
+    .footer-legal a { color: rgba(255, 255, 255, 0.5); }
+    .footer-legal a:hover { color: var(--color-gold); }
 
-    .footer-legal a:hover {
-      color: var(--color-gold);
-    }
-
-    /* ═══════════════════════════════════════════
-       RESPONSIVE
-       ═══════════════════════════════════════════ */
+    /* RESPONSIVE */
     @media (max-width: 968px) {
       .hero-inner,
       .focus-layout,
@@ -1345,67 +1280,31 @@
       }
 
       .pillars-grid,
-      .projects-grid {
-        grid-template-columns: 1fr;
-      }
+      .projects-grid { grid-template-columns: 1fr; }
 
-      .usp-grid {
-        grid-template-columns: 1fr;
-      }
+      .usp-grid { grid-template-columns: 1fr; }
 
       .usp-item {
         border-right: none;
         border-bottom: 1px solid rgba(255, 255, 255, 0.1);
       }
 
-      .people-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .footer-top {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .nav-links-main {
-        display: none;
-      }
+      .people-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+      .nav-links-main { display: none; }
     }
 
     @media (max-width: 600px) {
-      .hero {
-        padding: 4rem 0 5rem;
-      }
-
-      .hero-stats {
-        padding: 1.5rem;
-      }
-
-      .people-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-top {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-        text-align: center;
-      }
-
-      .footer-legal {
-        flex-direction: column;
-        gap: 0.5rem;
-      }
-
-      .top-bar-links {
-        display: none;
-      }
+      .hero { padding: 4rem 0 5rem; }
+      .hero-stats { padding: 1.5rem; }
+      .people-grid { grid-template-columns: 1fr; }
+      .fellow-card { flex-direction: column; text-align: center; }
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .footer-legal { flex-direction: column; gap: 0.5rem; }
+      .top-bar-links { display: none; }
     }
 
-    /* ═══════════════════════════════════════════
-       UTILITIES
-       ═══════════════════════════════════════════ */
     .visually-hidden {
       position: absolute;
       width: 1px;
@@ -1432,9 +1331,9 @@
   <div class="top-bar">
     <div class="container top-bar-inner">
       <ul class="top-bar-links">
-        <li><a href="#" data-i18n="top_directors">Directors Portal</a></li>
-        <li><a href="#" data-i18n="top_partners">Partner Network</a></li>
-        <li><a href="#" data-i18n="top_research">Research Repository</a></li>
+        <li><a href="#leadership" data-i18n="top_directors">Directors Portal</a></li>
+        <li><a href="#focus" data-i18n="top_partners">Partner Network</a></li>
+        <li><a href="#projects" data-i18n="top_research">Research Repository</a></li>
       </ul>
       <div class="lang-switch-top" role="group" aria-label="Language selection">
         <button class="lang-btn-top active" data-lang="en" aria-pressed="true">EN</button>
@@ -1458,7 +1357,7 @@
           <li><a href="#pillars" data-i18n="nav_pillars">Pillars</a></li>
           <li><a href="#focus" data-i18n="nav_focus">Jurisdiction</a></li>
           <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
-          <li><a href="#leadership" data-i18n="nav_leadership">Leadership</a></li>
+          <li><a href="#leadership" data-i18n="nav_leadership">Team</a></li>
           <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
         </ul>
         <a href="#contact" class="btn-primary" data-i18n="nav_cta">
@@ -1486,12 +1385,12 @@
       <div class="container">
         <div class="hero-inner">
           <div>
-            <div class="hero-tag" data-i18n="hero_kicker">Research Institute · Est. 2026</div>
-            <h1 data-i18n="hero_title">Sovereign Tech, <span class="highlight">Borderless IP</span> & Collaborative Defence.</h1>
-            <p class="hero-desc" data-i18n="hero_desc">Bridging EMEA and Ukraine through resilient DefenceTech, legal sovereignty, and mutual technological exchange. We operate at the intersection of law, technology, and national security.</p>
+            <div class="hero-tag" data-i18n="hero_kicker">Non-Profit Research Institute · Est. 2026</div>
+            <h1 data-i18n="hero_title">Sovereign Tech, <span class="highlight">Borderless IP</span> & Collaborative Research.</h1>
+            <p class="hero-desc" data-i18n="hero_desc">Bridging EMEA and Ukraine through comparative IP law, legal sovereignty, and collaborative technological research. We operate at the intersection of law, digital governance, and resilience.</p>
             <div class="hero-actions">
               <a href="#pillars" class="btn-hero-outline" data-i18n="hero_cta2">
-                <span>Our Framework concept</span> <span>→</span>
+                <span>Explore Framework</span> <span>→</span>
               </a>
             </div>
           </div>
@@ -1499,24 +1398,24 @@
       </div>
     </section>
 
-    <!-- USP SECTION (Lancashire style) -->
+    <!-- USP SECTION -->
     <section class="usp-section">
       <div class="container">
         <ul class="usp-grid">
           <li class="usp-item">
             <div class="usp-number">i</div>
             <h3 class="usp-title" data-i18n="usp_1_title">Cyber-defence</h3>
-            <p class="usp-desc" data-i18n="usp_1_desc">Active DefenceTech resilience and critical infrastructure protection across borders.</p>
+            <p class="usp-desc" data-i18n="usp_1_desc">Resilience research and critical infrastructure protection frameworks across borders.</p>
           </li>
           <li class="usp-item">
             <div class="usp-number">ii</div>
             <h3 class="usp-title" data-i18n="usp_2_title">Cross-border IP</h3>
-            <p class="usp-desc" data-i18n="usp_2_desc">Legal and technological sovereignty during rights transfer between EMEA and Ukraine.</p>
+            <p class="usp-desc" data-i18n="usp_2_desc">Comparative IP law, intermediary liability, and rights governance between EMEA and Ukraine.</p>
           </li>
           <li class="usp-item">
             <div class="usp-number">iii</div>
             <h3 class="usp-title" data-i18n="usp_3_title">Collaborative Tech</h3>
-            <p class="usp-desc" data-i18n="usp_3_desc">Joint R&D frameworks and secure knowledge transfer between allied nations.</p>
+            <p class="usp-desc" data-i18n="usp_3_desc">Joint R&D frameworks and academic knowledge transfer between partner institutions.</p>
           </li>
         </ul>
       </div>
@@ -1528,7 +1427,7 @@
         <div class="section-header">
           <div class="section-kicker" data-i18n="pillars_kicker">Our Framework</div>
           <h2 data-i18n="pillars_title">The Three Pillars of Sovereign Exchange</h2>
-          <p class="section-desc" data-i18n="pillars_desc">A unified framework designed to protect, transfer, and multiply technological value across borders without compromising legal or operational integrity.</p>
+          <p class="section-desc" data-i18n="pillars_desc">A unified academic framework designed to study, protect, and facilitate lawful technological and intellectual property governance across borders.</p>
         </div>
 
         <div class="pillars-grid">
@@ -1538,9 +1437,9 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036V11.25a2.25 2.25 0 01-2.25 2.25H7.5A2.25 2.25 0 015.25 11.25V5.714c0-.464.14-.915.403-1.297L8.36 1.36a.75.75 0 011.28 0l2.707 3.057c.263.382.403.833.403 1.297z"/>
               </svg>
             </div>
-            <span class="pillar-tag" data-i18n="c1_tag">01 · DEFENCETECH</span>
+            <span class="pillar-tag" data-i18n="c1_tag">01 · RESILIENCE</span>
             <h3 data-i18n="c1_title">Cyber-defence</h3>
-            <p data-i18n="c1_desc">Shifting the paradigm from civil security to active DefenceTech resilience and critical infrastructure protection. Our research focuses on threat detection, secure protocols, and national cyber-defence frameworks.</p>
+            <p data-i18n="c1_desc">Advancing policy and technical research on digital resilience and critical infrastructure protection. Our work focuses on secure protocols, standards, and cross-border governance.</p>
           </article>
 
           <article class="pillar-card">
@@ -1551,7 +1450,7 @@
             </div>
             <span class="pillar-tag" data-i18n="c2_tag">02 · SOVEREIGNTY</span>
             <h3 data-i18n="c2_title">Cross-border IP</h3>
-            <p data-i18n="c2_desc">Ensuring legal and technological sovereignty during rights transfer and licensing between EMEA and Ukrainian jurisdictions. We develop compliant frameworks for international IP protection.</p>
+            <p data-i18n="c2_desc">Empirical and legal analysis of intellectual property licensing, copyright governance, and intermediary liability between EMEA, EU, and Ukrainian jurisdictions.</p>
           </article>
 
           <article class="pillar-card">
@@ -1562,7 +1461,7 @@
             </div>
             <span class="pillar-tag" data-i18n="c3_tag">03 · TECH EXCHANGE</span>
             <h3 data-i18n="c3_title">Collaborative Tech</h3>
-            <p data-i18n="c3_desc">Direct facilitation of mutual technological exchange, joint R&D frameworks, and secure knowledge transfer. We enable allied nations to build shared technological capabilities.</p>
+            <p data-i18n="c3_desc">Facilitation of open academic exchange, joint R&D frameworks, and lawful knowledge transfer between research institutions across allied regions.</p>
           </article>
         </div>
       </div>
@@ -1575,39 +1474,39 @@
           <div class="focus-content">
             <div class="section-kicker" data-i18n="focus_kicker">Our Reach</div>
             <h2 data-i18n="focus_title">Jurisdictional Focus</h2>
-            <p data-i18n="focus_desc_1">Operating at the intersection of European, Middle Eastern, African, and Ukrainian legal frameworks to guarantee uncompromised technological sovereignty.</p>
-            <p data-i18n="focus_desc_2">We specialize in navigating complex regulatory environments to enable seamless, lawful technology transfer while maintaining operational security and compliance with international standards.</p>
+            <p data-i18n="focus_desc_1">Operating at the intersection of European, Middle Eastern, African, and Ukrainian legal frameworks to study cross-border digital and IP governance.</p>
+            <p data-i18n="focus_desc_2">We specialize in comparative regulatory analysis to support lawful, transparent technology transfer and open academic research.</p>
             
             <div class="focus-tags">
               <span class="focus-tag">EU Compliance</span>
               <span class="focus-tag">UA Law</span>
               <span class="focus-tag">EMEA Framework</span>
-              <span class="focus-tag">NATO Standards</span>
+              <span class="focus-tag">EU DSA &amp; IP Law</span>
             </div>
           </div>
 
           <div class="focus-visual">
-            <div class="focus-visual-title" data-i18n="focus_vis_title">Strategic Alignment</div>
+            <div class="focus-visual-title" data-i18n="focus_vis_title">Research Alignment</div>
             <div class="focus-map">
               <div class="map-row">
                 <span class="map-label">REGION</span>
                 <span class="map-value">EMEA + Ukraine</span>
               </div>
               <div class="map-row">
-                <span class="map-label">IP TRANSFER</span>
-                <span class="map-value accent">Secured</span>
+                <span class="map-label">IP GOVERNANCE</span>
+                <span class="map-value accent">Comparative Law</span>
               </div>
               <div class="map-row">
                 <span class="map-label">TECH EXCHANGE</span>
-                <span class="map-value">Active Protocols</span>
+                <span class="map-value">Open Research</span>
               </div>
               <div class="map-row">
                 <span class="map-label">COMPLIANCE</span>
-                <span class="map-value accent">ISO / GDPR</span>
+                <span class="map-value accent">GDPR / Open Access</span>
               </div>
               <div class="map-row">
-                <span class="map-label">PARTNERSHIPS</span>
-                <span class="map-value">12 Active</span>
+                <span class="map-label">OUTPUTS</span>
+                <span class="map-value">Academic &amp; Policy</span>
               </div>
             </div>
           </div>
@@ -1615,13 +1514,13 @@
       </div>
     </section>
 
-    <!-- PROJECTS SECTION (Card grid like Lancashire slider) -->
+    <!-- PROJECTS SECTION -->
     <section id="projects" class="projects-section">
       <div class="container">
         <div class="section-header">
           <div class="section-kicker" data-i18n="proj_kicker">Active Initiatives</div>
           <h2 data-i18n="proj_title">Featured Projects</h2>
-          <p class="section-desc" data-i18n="proj_desc">Our ongoing research programmes and operational initiatives advancing secure technology transfer.</p>
+          <p class="section-desc" data-i18n="proj_desc">Our ongoing research programmes advancing comparative IP law, transparency, and resilient digital governance.</p>
         </div>
 
         <div class="projects-grid">
@@ -1634,9 +1533,9 @@
               </div>
             </div>
             <div class="project-content">
-              <span class="project-tag">DefenceTech</span>
+              <span class="project-tag">Resilience</span>
               <h3 data-i18n="proj_1_title">Critical Infrastructure Shield</h3>
-              <p data-i18n="proj_1_desc">A joint research programme developing next-generation defensive protocols for Ukrainian energy and telecommunications infrastructure.</p>
+              <p data-i18n="proj_1_desc">A joint research programme examining regulatory and technical resilience protocols for energy and telecommunications networks.</p>
             </div>
           </article>
 
@@ -1651,7 +1550,7 @@
             <div class="project-content">
               <span class="project-tag">Legal Framework</span>
               <h3 data-i18n="proj_2_title">EMEA-UA IP Bridge</h3>
-              <p data-i18n="proj_2_desc">Development of a standardized framework for secure intellectual property licensing and transfer across European and Ukrainian jurisdictions.</p>
+              <p data-i18n="proj_2_desc">Empirical and comparative legal research on cross-border IP licensing, copyright takedown notices, and intermediary liability across EU (DSA), EMEA, and Ukrainian jurisdictions.</p>
             </div>
           </article>
 
@@ -1664,9 +1563,9 @@
               </div>
             </div>
             <div class="project-content">
-              <span class="project-tag">R&D Exchange</span>
+              <span class="project-tag">R&amp;D Exchange</span>
               <h3 data-i18n="proj_3_title">Tech Corridor Initiative</h3>
-              <p data-i18n="proj_3_desc">A secure technology exchange corridor enabling allied nations to share cutting-edge defensive capabilities and research insights.</p>
+              <p data-i18n="proj_3_desc">An academic exchange corridor enabling partner institutions to publish joint research and open-access policy briefs.</p>
             </div>
           </article>
         </div>
@@ -1677,34 +1576,48 @@
     <section id="leadership" class="people-section">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker" data-i18n="lead_kicker">Our Directors</div>
-          <h2 data-i18n="lead_title">Institute Leadership</h2>
-          <p class="section-desc" data-i18n="lead_desc">Our leadership team brings together expertise in international law, cyber-defence, and cross-border technology transfer.</p>
+          <div class="section-kicker" data-i18n="lead_kicker">Our Team</div>
+          <h2 data-i18n="lead_title">Institute Leadership &amp; Fellows</h2>
+          <p class="section-desc" data-i18n="lead_desc">Our team brings together expertise in international IP law, cyber-defence, and cross-border technology governance.</p>
         </div>
 
         <div class="people-grid">
           <article class="person-card">
             <div class="person-avatar">DK</div>
-            <h4 class="person-name" data-i18n="lead_1_name">Dr. Kovalenko</h4>
+            <h4 class="person-name" data-i18n="lead_1_name">Dr. Dmytro Kovalenko</h4>
             <p class="person-role" data-i18n="lead_1_role">Director of Cyber-defence Research</p>
           </article>
 
           <article class="person-card">
             <div class="person-avatar">SM</div>
-            <h4 class="person-name" data-i18n="lead_2_name">Prof. Moreau</h4>
+            <h4 class="person-name" data-i18n="lead_2_name">Prof. Sophie Moreau</h4>
             <p class="person-role" data-i18n="lead_2_role">Head of Cross-border IP Law</p>
           </article>
 
           <article class="person-card">
             <div class="person-avatar">AH</div>
-            <h4 class="person-name" data-i18n="lead_3_name">Dr. Hassan</h4>
+            <h4 class="person-name" data-i18n="lead_3_name">Dr. Amine Hassan</h4>
             <p class="person-role" data-i18n="lead_3_role">EMEA Partnerships Director</p>
           </article>
 
           <article class="person-card">
             <div class="person-avatar">LB</div>
-            <h4 class="person-name" data-i18n="lead_4_name">Dr. Bondar</h4>
+            <h4 class="person-name" data-i18n="lead_4_name">Dr. Lesya Bondar</h4>
             <p class="person-role" data-i18n="lead_4_role">Chief Technology Officer</p>
+          </article>
+        </div>
+
+        <div class="fellow-wrapper">
+          <article class="person-card fellow-card">
+            <div class="person-avatar fellow-avatar">RT</div>
+            <div>
+              <h4 class="person-name" data-i18n="fellow_1_name">Rajesh Tripathi</h4>
+              <p class="person-role" style="font-weight: 600; color: var(--color-blue); margin-bottom: 0.35rem;" data-i18n="fellow_1_role">Research Fellow, Cross-border IP Programme</p>
+              <p class="person-role" data-i18n="fellow_1_bio">Focuses on comparative copyright law, intermediary liability, and cross-border content governance across EMEA and EU (DSA) jurisdictions.</p>
+              <p style="font-size: 0.8rem; margin-top: 0.45rem;">
+                <a href="mailto:rajeshtripathi@iccc.edu.ci">rajeshtripathi@iccc.edu.ci</a>
+              </p>
+            </div>
           </article>
         </div>
       </div>
@@ -1726,12 +1639,12 @@
             </button>
             <div class="accordion-content">
               <div class="accordion-content-inner" data-i18n="faq_1_a">
-                <p>We maintain dedicated legal teams specializing in EMEA, Ukrainian, and international IP law. Our framework includes:</p>
+                <p>We maintain dedicated legal research teams specializing in EMEA, EU, and Ukrainian IP law. Our framework includes:</p>
                 <ul>
                   <li>Multi-jurisdictional compliance verification</li>
-                  <li>Secure IP transfer protocols</li>
-                  <li>Continuous regulatory monitoring</li>
-                  <li>Bilateral treaty alignment</li>
+                  <li>Comparative copyright and intermediary liability studies</li>
+                  <li>Continuous regulatory monitoring (including EU DSA)</li>
+                  <li>Open-access academic working papers</li>
                 </ul>
               </div>
             </div>
@@ -1739,17 +1652,17 @@
 
           <div class="accordion-item">
             <button class="accordion-btn" aria-expanded="false">
-              <span data-i18n="faq_2_q">What security standards does ICCC adhere to?</span>
+              <span data-i18n="faq_2_q">What research ethics and data standards does ICCC adhere to?</span>
               <span class="accordion-icon">▼</span>
             </button>
             <div class="accordion-content">
               <div class="accordion-content-inner" data-i18n="faq_2_a">
-                <p>All ICCC operations comply with the highest international standards including:</p>
+                <p>ICCC adheres to international research ethics and data protection standards including:</p>
                 <ul>
-                  <li>ISO 27001 Information Security Management</li>
-                  <li>GDPR compliance for data protection</li>
-                  <li>NATO STANAG security protocols</li>
-                  <li>AES-256 encryption for all transmissions</li>
+                  <li>GDPR compliance for data protection and privacy</li>
+                  <li>Strict non-redistribution of personally identifiable information (PII)</li>
+                  <li>Open-access academic publication standards</li>
+                  <li>TLS 1.3 encryption for institutional communications</li>
                 </ul>
               </div>
             </div>
@@ -1762,12 +1675,12 @@
             </button>
             <div class="accordion-content">
               <div class="accordion-content-inner" data-i18n="faq_3_a">
-                <p>We welcome collaboration from government bodies, defence contractors, research institutions, and legal firms. Engagement typically involves:</p>
+                <p>We welcome academic and policy collaboration with universities, non-profit institutes, and legal researchers. Engagement typically involves:</p>
                 <ul>
-                  <li>Initial secure consultation (48-hour response)</li>
-                  <li>Jurisdictional alignment assessment</li>
-                  <li>Framework customization</li>
-                  <li>Ongoing operational partnership</li>
+                  <li>Initial consultation (48-hour response)</li>
+                  <li>Joint research scoping and methodology review</li>
+                  <li>Collaborative working papers and peer-reviewed publications</li>
+                  <li>Open academic data governance alignment</li>
                 </ul>
               </div>
             </div>
@@ -1782,9 +1695,9 @@
         <div class="contact-inner">
           <div class="contact-layout">
             <div class="contact-info">
-              <div class="section-kicker" style="color: var(--color-gold);" data-i18n="contact_kicker">Secure Dialogue</div>
-              <h2 data-i18n="contact_title">Initiate Secure Dialogue</h2>
-              <p data-i18n="contact_desc">Reach out to our legal and technical directors for jurisdictional alignment, IP licensing frameworks, or collaborative R&D opportunities. All communications are encrypted end-to-end.</p>
+              <div class="section-kicker" style="color: var(--color-gold);" data-i18n="contact_kicker">Academic Dialogue</div>
+              <h2 data-i18n="contact_title">Initiate Dialogue</h2>
+              <p data-i18n="contact_desc">Reach out to our legal and research teams regarding comparative IP studies, institutional partnerships, or open-access publications.</p>
 
               <div class="contact-details">
                 <div class="contact-detail">
@@ -1806,8 +1719,8 @@
                     </svg>
                   </div>
                   <div>
-                    <div class="contact-detail-label" data-i18n="contact_enc_label">Encryption</div>
-                    <div class="contact-detail-value">TLS 1.3 · AES-256</div>
+                    <div class="contact-detail-label" data-i18n="contact_enc_label">Data Governance</div>
+                    <div class="contact-detail-value">GDPR · TLS 1.3</div>
                   </div>
                 </div>
 
@@ -1820,35 +1733,12 @@
                   </div>
                   <div>
                     <div class="contact-detail-label" data-i18n="contact_loc_label">Jurisdiction</div>
-                    <div class="contact-detail-value" data-i18n="contact_loc_value">EMEA & Ukraine</div>
+                    <div class="contact-detail-value" data-i18n="contact_loc_value">EMEA &amp; Ukraine</div>
                   </div>
                 </div>
               </div>
             </div>
 
-          <div class="hero-stats">
-            <div class="hero-stats-title" data-i18n="stats_title">Operational Status</div>
-            <div class="stat-row">
-              <span class="stat-label" data-i18n="stat_1_label">Status</span>
-              <span class="stat-badge">● ACTIVE</span>
-            </div>
-            <div class="stat-row">
-              <span class="stat-label" data-i18n="stat_2_label">Jurisdictions</span>
-              <span class="stat-value accent">EMEA / UA</span>
-            </div>
-            <div class="stat-row">
-              <span class="stat-label" data-i18n="stat_3_label">Compliance</span>
-              <span class="stat-value">ISO / GDPR / UA</span>
-            </div>
-            <div class="stat-row">
-              <span class="stat-label" data-i18n="stat_4_label">Encryption</span>
-              <span class="stat-value">AES-256 / TLS 1.3</span>
-            </div>
-            <div class="stat-row">
-              <span class="stat-label" data-i18n="stat_5_label">Response</span>
-              <span class="stat-value">48 hours</span>
-            </div>
-          </div>
             <div>
               <form id="contact-form">
                 <div class="form-group">
@@ -1864,7 +1754,7 @@
                   <textarea id="message" name="message" required placeholder="Tell us about your inquiry..."></textarea>
                 </div>
                 <button type="submit" class="btn-submit" data-i18n="form_btn">
-                  <span>Transmit Secure Inquiry</span>
+                  <span>Send Inquiry</span>
                   <span>→</span>
                 </button>
               </form>
@@ -1875,8 +1765,8 @@
                     <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/>
                   </svg>
                 </div>
-                <h3 data-i18n="success_title">Transmission Received</h3>
-                <p data-i18n="success_desc">Your inquiry has been logged securely. A director will respond within 48 hours.</p>
+                <h3 data-i18n="success_title">Inquiry Received</h3>
+                <p data-i18n="success_desc">Your message has been logged. A member of our team will respond within 48 hours.</p>
               </div>
             </div>
           </div>
@@ -1891,7 +1781,7 @@
       <div class="footer-top">
         <div class="footer-brand">
           <div class="logo-mark">ICCC³</div>
-          <p data-i18n="footer_brand">Institute for Cyber-defence, Cross-border IP & Collaborative Tech. Bridging EMEA and Ukraine through resilient technology frameworks.</p>
+          <p data-i18n="footer_brand">Institute for Cyber-defence, Cross-border IP &amp; Collaborative Tech. Non-profit academic research bridging EMEA and Ukraine.</p>
         </div>
 
         <div class="footer-column">
@@ -1900,17 +1790,17 @@
             <li><a href="#pillars" data-i18n="nav_pillars">Pillars</a></li>
             <li><a href="#focus" data-i18n="nav_focus">Jurisdiction</a></li>
             <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
-            <li><a href="#leadership" data-i18n="nav_leadership">Leadership</a></li>
+            <li><a href="#leadership" data-i18n="nav_leadership">Team</a></li>
           </ul>
         </div>
 
         <div class="footer-column">
           <h4 data-i18n="footer_research">Research</h4>
           <ul>
-            <li><a href="#" data-i18n="footer_pubs">Publications</a></li>
-            <li><a href="#" data-i18n="footer_data">Data Repository</a></li>
-            <li><a href="#" data-i18n="footer_partners">Partners</a></li>
-            <li><a href="#" data-i18n="footer_collab">Collaborate</a></li>
+            <li><a href="#projects" data-i18n="footer_pubs">Publications</a></li>
+            <li><a href="#projects" data-i18n="footer_data">Data Repository</a></li>
+            <li><a href="#focus" data-i18n="footer_partners">Partners</a></li>
+            <li><a href="#contact" data-i18n="footer_collab">Collaborate</a></li>
           </ul>
         </div>
 
@@ -1929,7 +1819,7 @@
         <p data-i18n="footer_copy">© 2026 ICCC. All rights reserved.</p>
         <ul class="footer-legal">
           <li><a href="#" data-i18n="footer_status">Operational Status: Active</a></li>
-          <li><a href="#">ISO 27001 Certified</a></li>
+          <li><a href="#" data-i18n="footer_entity">Non-Profit Academic Entity</a></li>
         </ul>
       </div>
     </div>
@@ -1938,14 +1828,13 @@
   <!-- JAVASCRIPT -->
   <script>
     document.addEventListener("DOMContentLoaded", () => {
-      // ═══ ACCORDION ═══
+      // ACCORDION
       const accordionBtns = document.querySelectorAll('.accordion-btn');
       accordionBtns.forEach(btn => {
         btn.addEventListener('click', () => {
           const expanded = btn.getAttribute('aria-expanded') === 'true';
           const content = btn.nextElementSibling;
           
-          // Close all others
           accordionBtns.forEach(otherBtn => {
             if (otherBtn !== btn) {
               otherBtn.setAttribute('aria-expanded', 'false');
@@ -1953,7 +1842,6 @@
             }
           });
 
-          // Toggle current
           btn.setAttribute('aria-expanded', !expanded);
           if (!expanded) {
             content.style.maxHeight = content.scrollHeight + 'px';
@@ -1963,7 +1851,7 @@
         });
       });
 
-      // ═══ FORM HANDLING ═══
+      // FORM HANDLING
       const form = document.getElementById('contact-form');
       const successMessage = document.getElementById('success-message');
 
@@ -1973,18 +1861,20 @@
         successMessage.classList.add('show');
       });
 
-      // ═══ SMOOTH SCROLL ═══
+      // SMOOTH SCROLL
       document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
+          const href = this.getAttribute('href');
+          if (href === '#') return;
           e.preventDefault();
-          const target = document.querySelector(this.getAttribute('href'));
+          const target = document.querySelector(href);
           if (target) {
             target.scrollIntoView({ behavior: 'smooth', block: 'start' });
           }
         });
       });
 
-      // ═══ TRANSLATIONS ═══
+      // TRANSLATIONS
       const translations = {
         en: {
           top_directors: "Directors Portal",
@@ -1994,89 +1884,85 @@
           nav_pillars: "Pillars",
           nav_focus: "Jurisdiction",
           nav_projects: "Projects",
-          nav_leadership: "Leadership",
+          nav_leadership: "Team",
           nav_contact: "Contact",
           nav_cta: "Initiate Dialogue",
           bc_home: "Home",
           bc_institutes: "Research Institutes",
           bc_current: "ICCC",
-          hero_kicker: "Research Institute · Est. 2026",
-          hero_title: 'Sovereign Tech, <span class="highlight">Borderless IP</span> & Collaborative Defence.',
-          hero_desc: "Bridging EMEA and Ukraine through resilient DefenceTech, legal sovereignty, and mutual technological exchange. We operate at the intersection of law, technology, and national security.",
-          hero_cta: "Initiate Dialogue",
+          hero_kicker: "Non-Profit Research Institute · Est. 2026",
+          hero_title: 'Sovereign Tech, <span class="highlight">Borderless IP</span> & Collaborative Research.',
+          hero_desc: "Bridging EMEA and Ukraine through comparative IP law, legal sovereignty, and collaborative technological research. We operate at the intersection of law, digital governance, and resilience.",
           hero_cta2: "Explore Framework",
-          stats_title: "Operational Status",
-          stat_1_label: "Status",
-          stat_2_label: "Jurisdictions",
-          stat_3_label: "Compliance",
-          stat_4_label: "Encryption",
-          stat_5_label: "Response",
           usp_1_title: "Cyber-defence",
-          usp_1_desc: "Active DefenceTech resilience and critical infrastructure protection across borders.",
+          usp_1_desc: "Resilience research and critical infrastructure protection frameworks across borders.",
           usp_2_title: "Cross-border IP",
-          usp_2_desc: "Legal and technological sovereignty during rights transfer between EMEA and Ukraine.",
+          usp_2_desc: "Comparative IP law, intermediary liability, and rights governance between EMEA and Ukraine.",
           usp_3_title: "Collaborative Tech",
-          usp_3_desc: "Joint R&D frameworks and secure knowledge transfer between allied nations.",
+          usp_3_desc: "Joint R&D frameworks and academic knowledge transfer between partner institutions.",
           pillars_kicker: "Our Framework",
           pillars_title: "The Three Pillars of Sovereign Exchange",
-          pillars_desc: "A unified framework designed to protect, transfer, and multiply technological value across borders without compromising legal or operational integrity.",
-          c1_tag: "01 · DEFENCETECH",
+          pillars_desc: "A unified academic framework designed to study, protect, and facilitate lawful technological and intellectual property governance across borders.",
+          c1_tag: "01 · RESILIENCE",
           c1_title: "Cyber-defence",
-          c1_desc: "Shifting the paradigm from civil security to active DefenceTech resilience and critical infrastructure protection. Our research focuses on threat detection, secure protocols, and national cyber-defence frameworks.",
+          c1_desc: "Advancing policy and technical research on digital resilience and critical infrastructure protection. Our work focuses on secure protocols, standards, and cross-border governance.",
           c2_tag: "02 · SOVEREIGNTY",
           c2_title: "Cross-border IP",
-          c2_desc: "Ensuring legal and technological sovereignty during rights transfer and licensing between EMEA and Ukrainian jurisdictions. We develop compliant frameworks for international IP protection.",
+          c2_desc: "Empirical and legal analysis of intellectual property licensing, copyright governance, and intermediary liability between EMEA, EU, and Ukrainian jurisdictions.",
           c3_tag: "03 · TECH EXCHANGE",
           c3_title: "Collaborative Tech",
-          c3_desc: "Direct facilitation of mutual technological exchange, joint R&D frameworks, and secure knowledge transfer. We enable allied nations to build shared technological capabilities.",
+          c3_desc: "Facilitation of open academic exchange, joint R&D frameworks, and lawful knowledge transfer between research institutions across allied regions.",
           focus_kicker: "Our Reach",
           focus_title: "Jurisdictional Focus",
-          focus_desc_1: "Operating at the intersection of European, Middle Eastern, African, and Ukrainian legal frameworks to guarantee uncompromised technological sovereignty.",
-          focus_desc_2: "We specialize in navigating complex regulatory environments to enable seamless, lawful technology transfer while maintaining operational security and compliance with international standards.",
-          focus_vis_title: "Strategic Alignment",
+          focus_desc_1: "Operating at the intersection of European, Middle Eastern, African, and Ukrainian legal frameworks to study cross-border digital and IP governance.",
+          focus_desc_2: "We specialize in comparative regulatory analysis to support lawful, transparent technology transfer and open academic research.",
+          focus_vis_title: "Research Alignment",
           proj_kicker: "Active Initiatives",
           proj_title: "Featured Projects",
-          proj_desc: "Our ongoing research programmes and operational initiatives advancing secure technology transfer.",
+          proj_desc: "Our ongoing research programmes advancing comparative IP law, transparency, and resilient digital governance.",
           proj_1_title: "Critical Infrastructure Shield",
-          proj_1_desc: "A joint research programme developing next-generation defensive protocols for Ukrainian energy and telecommunications infrastructure.",
+          proj_1_desc: "A joint research programme examining regulatory and technical resilience protocols for energy and telecommunications networks.",
           proj_2_title: "EMEA-UA IP Bridge",
-          proj_2_desc: "Development of a standardized framework for secure intellectual property licensing and transfer across European and Ukrainian jurisdictions.",
+          proj_2_desc: "Empirical and comparative legal research on cross-border IP licensing, copyright takedown notices, and intermediary liability across EU (DSA), EMEA, and Ukrainian jurisdictions.",
           proj_3_title: "Tech Corridor Initiative",
-          proj_3_desc: "A secure technology exchange corridor enabling allied nations to share cutting-edge defensive capabilities and research insights.",
-          lead_kicker: "Our Directors",
-          lead_title: "Institute Leadership",
-          lead_desc: "Our leadership team brings together expertise in international law, cyber-defence, and cross-border technology transfer.",
-          lead_1_name: "Dr. Kovalenko",
+          proj_3_desc: "An academic exchange corridor enabling partner institutions to publish joint research and open-access policy briefs.",
+          lead_kicker: "Our Team",
+          lead_title: "Institute Leadership & Fellows",
+          lead_desc: "Our team brings together expertise in international IP law, cyber-defence, and cross-border technology governance.",
+          lead_1_name: "Dr. Dmytro Kovalenko",
           lead_1_role: "Director of Cyber-defence Research",
-          lead_2_name: "Prof. Moreau",
+          lead_2_name: "Prof. Sophie Moreau",
           lead_2_role: "Head of Cross-border IP Law",
-          lead_3_name: "Dr. Hassan",
+          lead_3_name: "Dr. Amine Hassan",
           lead_3_role: "EMEA Partnerships Director",
-          lead_4_name: "Dr. Bondar",
+          lead_4_name: "Dr. Lesya Bondar",
           lead_4_role: "Chief Technology Officer",
+          fellow_1_name: "Rajesh Tripathi",
+          fellow_1_role: "Research Fellow, Cross-border IP Programme",
+          fellow_1_bio: "Focuses on comparative copyright law, intermediary liability, and cross-border content governance across EMEA and EU (DSA) jurisdictions.",
           faq_kicker: "Research Alignment",
           faq_title: "Our Strategic Framework",
           faq_1_q: "How does ICCC ensure legal sovereignty across jurisdictions?",
-          faq_1_a: "<p>We maintain dedicated legal teams specializing in EMEA, Ukrainian, and international IP law. Our framework includes:</p><ul><li>Multi-jurisdictional compliance verification</li><li>Secure IP transfer protocols</li><li>Continuous regulatory monitoring</li><li>Bilateral treaty alignment</li></ul>",
-          faq_2_q: "What security standards does ICCC adhere to?",
-          faq_2_a: "<p>All ICCC operations comply with the highest international standards including:</p><ul><li>ISO 27001 Information Security Management</li><li>GDPR compliance for data protection</li><li>NATO STANAG security protocols</li><li>AES-256 encryption for all transmissions</li></ul>",
+          faq_1_a: "<p>We maintain dedicated legal research teams specializing in EMEA, EU, and Ukrainian IP law. Our framework includes:</p><ul><li>Multi-jurisdictional compliance verification</li><li>Comparative copyright and intermediary liability studies</li><li>Continuous regulatory monitoring (including EU DSA)</li><li>Open-access academic working papers</li></ul>",
+          faq_2_q: "What research ethics and data standards does ICCC adhere to?",
+          faq_2_a: "<p>ICCC adheres to international research ethics and data protection standards including:</p><ul><li>GDPR compliance for data protection and privacy</li><li>Strict non-redistribution of personally identifiable information (PII)</li><li>Open-access academic publication standards</li><li>TLS 1.3 encryption for institutional communications</li></ul>",
           faq_3_q: "How can organisations engage with ICCC?",
-          faq_3_a: "<p>We welcome collaboration from government bodies, defence contractors, research institutions, and legal firms. Engagement typically involves:</p><ul><li>Initial secure consultation (48-hour response)</li><li>Jurisdictional alignment assessment</li><li>Framework customization</li><li>Ongoing operational partnership</li></ul>",
-          contact_kicker: "Secure Dialogue",
-          contact_title: "Initiate Secure Dialogue",
-          contact_desc: "Reach out to our legal and technical directors for jurisdictional alignment, IP licensing frameworks, or collaborative R&D opportunities. All communications are encrypted end-to-end.",
+          faq_3_a: "<p>We welcome academic and policy collaboration with universities, non-profit institutes, and legal researchers. Engagement typically involves:</p><ul><li>Initial consultation (48-hour response)</li><li>Joint research scoping and methodology review</li><li>Collaborative working papers and peer-reviewed publications</li><li>Open academic data governance alignment</li></ul>",
+          contact_kicker: "Academic Dialogue",
+          contact_title: "Initiate Dialogue",
+          contact_desc: "Reach out to our legal and research teams regarding comparative IP studies, institutional partnerships, or open-access publications.",
           contact_time_label: "Response Time",
           contact_time_value: "Within 48 hours",
-          contact_enc_label: "Encryption",
+          contact_enc_label: "Data Governance",
           contact_loc_label: "Jurisdiction",
           contact_loc_value: "EMEA & Ukraine",
           form_name: "Full Name / Organisation",
           form_email: "Official Email",
           form_msg: "Inquiry Details",
-          form_btn: "Transmit Secure Inquiry",
-          success_title: "Transmission Received",
-          success_desc: "Your inquiry has been logged securely. A director will respond within 48 hours.",
-          footer_brand: "Institute for Cyber-defence, Cross-border IP & Collaborative Tech. Bridging EMEA and Ukraine through resilient technology frameworks.",
+          form_btn: "Send Inquiry",
+          success_title: "Inquiry Received",
+          success_desc: "Your message has been logged. A member of our team will respond within 48 hours.",
+          footer_brand: "Institute for Cyber-defence, Cross-border IP & Collaborative Tech. Non-profit academic research bridging EMEA and Ukraine.",
           footer_nav: "Navigation",
           footer_research: "Research",
           footer_pubs: "Publications",
@@ -2089,7 +1975,8 @@
           footer_cookies: "Cookie Notice",
           footer_access: "Accessibility",
           footer_copy: "© 2026 ICCC. All rights reserved.",
-          footer_status: "Operational Status: Active"
+          footer_status: "Operational Status: Active",
+          footer_entity: "Non-Profit Academic Entity"
         },
         fr: {
           top_directors: "Portail des directeurs",
@@ -2099,89 +1986,85 @@
           nav_pillars: "Piliers",
           nav_focus: "Juridiction",
           nav_projects: "Projets",
-          nav_leadership: "Direction",
+          nav_leadership: "Équipe",
           nav_contact: "Contact",
           nav_cta: "Initier le dialogue",
           bc_home: "Accueil",
           bc_institutes: "Instituts de recherche",
           bc_current: "ICCC",
-          hero_kicker: "Institut de recherche · Étab. 2026",
-          hero_title: 'Technologie souveraine, <span class="highlight">PI sans frontières</span> & Défense collaborative.',
-          hero_desc: "Relier l'EMEA et l'Ukraine grâce à une DefenceTech résiliente, une souveraineté juridique et un échange technologique mutuel.",
-          hero_cta: "Initier le dialogue",
+          hero_kicker: "Institut de recherche à but non lucratif · Étab. 2026",
+          hero_title: 'Technologie souveraine, <span class="highlight">PI sans frontières</span> & Recherche collaborative.',
+          hero_desc: "Relier l'EMEA et l'Ukraine par le droit comparé de la PI, la souveraineté juridique et la recherche technologique collaborative.",
           hero_cta2: "Explorer le cadre",
-          stats_title: "Statut opérationnel",
-          stat_1_label: "Statut",
-          stat_2_label: "Juridictions",
-          stat_3_label: "Conformité",
-          stat_4_label: "Chiffrement",
-          stat_5_label: "Réponse",
           usp_1_title: "Cyberdéfense",
-          usp_1_desc: "Résilience active de la DefenceTech et protection des infrastructures critiques au-delà des frontières.",
+          usp_1_desc: "Recherche sur la résilience et cadres de protection des infrastructures critiques au-delà des frontières.",
           usp_2_title: "PI Transfrontalière",
-          usp_2_desc: "Souveraineté juridique et technologique lors du transfert de droits entre l'EMEA et l'Ukraine.",
+          usp_2_desc: "Droit comparé de la PI, responsabilité des intermédiaires et gouvernance des droits entre l'EMEA et l'Ukraine.",
           usp_3_title: "Technologies Collaboratives",
-          usp_3_desc: "Cadres de R&D conjoints et transfert sécurisé de connaissances entre nations alliées.",
+          usp_3_desc: "Cadres de R&D conjoints et transfert académique de connaissances entre institutions partenaires.",
           pillars_kicker: "Notre Cadre",
           pillars_title: "Les Trois Piliers de l'Échange Souverain",
-          pillars_desc: "Un cadre unifié conçu pour protéger, transférer et multiplier la valeur technologique au-delà des frontières.",
-          c1_tag: "01 · DEFENCETECH",
+          pillars_desc: "Un cadre académique unifié conçu pour étudier et faciliter une gouvernance licite des technologies et de la propriété intellectuelle.",
+          c1_tag: "01 · RÉSILIENCE",
           c1_title: "Cyberdéfense",
-          c1_desc: "Faire évoluer le paradigme de la sécurité civile vers la résilience active de la DefenceTech et la protection des infrastructures critiques.",
+          c1_desc: "Recherche politique et technique sur la résilience numérique et la protection des infrastructures critiques.",
           c2_tag: "02 · SOUVERAINETÉ",
           c2_title: "PI Transfrontalière",
-          c2_desc: "Garantir la souveraineté juridique et technologique lors du transfert et de l'octroi de licences entre les juridictions EMEA et l'Ukraine.",
+          c2_desc: "Analyse juridique empirique des licences de PI, de la gouvernance du droit d'auteur et de la responsabilité des intermédiaires (EMEA, UE, Ukraine).",
           c3_tag: "03 · ÉCHANGE TECH",
           c3_title: "Technologies Collaboratives",
-          c3_desc: "Facilitation directe de l'échange technologique mutuel, des cadres de R&D conjoints et du transfert sécurisé de connaissances.",
+          c3_desc: "Facilitation des échanges académiques ouverts, des cadres de R&D conjoints et du transfert de connaissances.",
           focus_kicker: "Notre Portée",
           focus_title: "Focus Juridictionnel",
-          focus_desc_1: "Opérer à l'intersection des cadres juridiques européen, moyen-oriental, africain et ukrainien.",
-          focus_desc_2: "Nous sommes spécialisés dans la navigation d'environnements réglementaires complexes.",
-          focus_vis_title: "Alignement Stratégique",
+          focus_desc_1: "Opérer à l'intersection des cadres juridiques européen, moyen-oriental, africain et ukrainien pour étudier la gouvernance numérique et de la PI.",
+          focus_desc_2: "Nous sommes spécialisés dans l'analyse réglementaire comparative pour soutenir la recherche académique ouverte.",
+          focus_vis_title: "Alignement de Recherche",
           proj_kicker: "Initiatives Actives",
           proj_title: "Projets en Vedette",
-          proj_desc: "Nos programmes de recherche et initiatives opérationnelles en cours.",
+          proj_desc: "Nos programmes de recherche en cours sur le droit comparé de la PI, la transparence et la gouvernance numérique.",
           proj_1_title: "Bouclier d'Infrastructure Critique",
-          proj_1_desc: "Un programme de recherche conjoint développant des protocoles défensifs de nouvelle génération.",
+          proj_1_desc: "Un programme de recherche examinant les protocoles réglementaires et techniques de résilience des réseaux.",
           proj_2_title: "Pont PI EMEA-UA",
-          proj_2_desc: "Développement d'un cadre standardisé pour l'octroi de licences de propriété intellectuelle sécurisées.",
+          proj_2_desc: "Recherche juridique empirique et comparative sur les licences de PI transfrontalières, les notifications de retrait et la responsabilité des intermédiaires (DSA UE, EMEA, Ukraine).",
           proj_3_title: "Initiative du Corridor Technologique",
-          proj_3_desc: "Un corridor d'échange technologique sécurisé permettant aux nations alliées de partager des capacités.",
-          lead_kicker: "Nos Directeurs",
-          lead_title: "Direction de l'Institut",
-          lead_desc: "Notre équipe de direction réunit une expertise en droit international, cyberdéfense et transfert technologique.",
-          lead_1_name: "Dr. Kovalenko",
+          proj_3_desc: "Un corridor d'échange académique permettant aux institutions partenaires de publier des travaux en libre accès.",
+          lead_kicker: "Notre Équipe",
+          lead_title: "Direction et Chercheurs",
+          lead_desc: "Notre équipe réunit une expertise en droit international de la PI, cyberdéfense et gouvernance technologique.",
+          lead_1_name: "Dr. Dmytro Kovalenko",
           lead_1_role: "Directeur de la Recherche en Cyberdéfense",
-          lead_2_name: "Prof. Moreau",
+          lead_2_name: "Prof. Sophie Moreau",
           lead_2_role: "Responsable du Droit de la PI Transfrontalière",
-          lead_3_name: "Dr. Hassan",
+          lead_3_name: "Dr. Amine Hassan",
           lead_3_role: "Directeur des Partenariats EMEA",
-          lead_4_name: "Dr. Bondar",
+          lead_4_name: "Dr. Lesya Bondar",
           lead_4_role: "Directeur Technique",
+          fellow_1_name: "Rajesh Tripathi",
+          fellow_1_role: "Chercheur, Programme PI Transfrontalière",
+          fellow_1_bio: "Spécialisé en droit comparé d'auteur, responsabilité des intermédiaires et gouvernance des contenus (EMEA et UE / DSA).",
           faq_kicker: "Alignement de Recherche",
           faq_title: "Notre Cadre Stratégique",
           faq_1_q: "Comment ICCC assure-t-il la souveraineté juridique ?",
-          faq_1_a: "<p>Nous maintenons des équipes juridiques dédiées. Notre cadre comprend :</p><ul><li>Vérification de conformité multi-juridictionnelle</li><li>Protocoles de transfert de PI sécurisés</li><li>Surveillance réglementaire continue</li><li>Alignement sur les traités bilatéraux</li></ul>",
-          faq_2_q: "À quelles normes de sécurité ICCC adhère-t-il ?",
-          faq_2_a: "<p>Toutes les opérations ICCC respectent les normes les plus élevées :</p><ul><li>ISO 27001</li><li>Conformité RGPD</li><li>Protocoles STANAG de l'OTAN</li><li>Chiffrement AES-256</li></ul>",
-          faq_3_q: "Comment les organisations peuvent-elles s'engager avec ICCC ?",
-          faq_3_a: "<p>Nous accueillons la collaboration. L'engagement implique généralement :</p><ul><li>Consultation initiale sécurisée</li><li>Évaluation d'alignement juridictionnel</li><li>Personnalisation du cadre</li><li>Partenariat opérationnel continu</li></ul>",
-          contact_kicker: "Dialogue Sécurisé",
-          contact_title: "Initier un dialogue sécurisé",
-          contact_desc: "Contactez nos directeurs juridiques et techniques. Toutes les communications sont chiffrées de bout en bout.",
+          faq_1_a: "<p>Nous maintenons des équipes de recherche juridique dédiées (EMEA, UE, Ukraine). Notre cadre comprend :</p><ul><li>Vérification de conformité multi-juridictionnelle</li><li>Études comparées sur le droit d'auteur et les intermédiaires</li><li>Veille réglementaire continue (dont le DSA de l'UE)</li><li>Documents de travail académiques en libre accès</li></ul>",
+          faq_2_q: "Quelles normes d'éthique et de données ICCC applique-t-il ?",
+          faq_2_a: "<p>ICCC respecte les normes internationales d'éthique de la recherche et de protection des données :</p><ul><li>Conformité RGPD</li><li>Non-redistribution stricte des données personnelles (PII)</li><li>Normes de publication en libre accès</li><li>Chiffrement TLS 1.3 pour les communications</li></ul>",
+          faq_3_q: "Comment les organisations peuvent-elles collaborer avec ICCC ?",
+          faq_3_a: "<p>Nous accueillons les collaborations académiques et politiques avec des universités et instituts à but non lucratif :</p><ul><li>Consultation initiale (réponse sous 48 heures)</li><li>Définition conjointe de la méthodologie</li><li>Publications en libre accès et revues à comité de lecture</li><li>Alignement sur la gouvernance ouverte des données</li></ul>",
+          contact_kicker: "Dialogue Académique",
+          contact_title: "Initier le dialogue",
+          contact_desc: "Contactez nos équipes juridiques et de recherche concernant nos études comparées en PI ou nos publications en libre accès.",
           contact_time_label: "Temps de réponse",
           contact_time_value: "Sous 48 heures",
-          contact_enc_label: "Chiffrement",
+          contact_enc_label: "Gouvernance des données",
           contact_loc_label: "Juridiction",
           contact_loc_value: "EMEA & Ukraine",
           form_name: "Nom complet / Organisation",
           form_email: "E-mail officiel",
           form_msg: "Détails de la demande",
-          form_btn: "Transmettre la demande",
-          success_title: "Transmission reçue",
-          success_desc: "Votre demande a été enregistrée en toute sécurité.",
-          footer_brand: "Institut de Cyberdéfense, de PI Transfrontalière et de Technologies Collaboratives.",
+          form_btn: "Envoyer la demande",
+          success_title: "Demande reçue",
+          success_desc: "Votre message a été enregistré. Un membre de notre équipe vous répondra sous 48 heures.",
+          footer_brand: "Institut de Cyberdéfense, de PI Transfrontalière et de Technologies Collaboratives. Recherche académique à but non lucratif.",
           footer_nav: "Navigation",
           footer_research: "Recherche",
           footer_pubs: "Publications",
@@ -2194,7 +2077,8 @@
           footer_cookies: "Avis sur les Cookies",
           footer_access: "Accessibilité",
           footer_copy: "© 2026 ICCC. Tous droits réservés.",
-          footer_status: "Statut opérationnel : Actif"
+          footer_status: "Statut opérationnel : Actif",
+          footer_entity: "Entité Académique à But Non Lucratif"
         }
       };
 
